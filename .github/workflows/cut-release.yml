@@ -91,7 +91,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: "1.24"
+          go-version: "1.27"
 
       # zig is the C cross-compiler for the linux/amd64 cgo build.
       - name: Set up Zig

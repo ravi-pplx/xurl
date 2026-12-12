@@ -1,6 +1,6 @@
 module github.com/xdevplatform/xurl
 
-go 1.24.2
+go 1.27
 
 require (
 	github.com/charmbracelet/bubbletea v1.3.10
